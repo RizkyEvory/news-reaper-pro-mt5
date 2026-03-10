@@ -13,8 +13,7 @@
 
 ---
 
-![Image](https://github.com/user-attachments/assets/c28ea1f8-d4be-45a2-969b-c2cfa048d769)
-![M4DI News Reaper PRO Banner](https://via.placeholder.com/900x200/0a0f1f/FFD700?text=⚡+M4DI+NEWS+REAPER+PRO+V2.6+⚡)
+![M4DI News Reaper PRO Banner](https://github.com/user-attachments/assets/c28ea1f8-d4be-45a2-969b-c2cfa048d769)
 
 </div>
 
